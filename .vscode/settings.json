@@ -1,0 +1,7 @@
+{
+  "commitsmith.provider": "openrouter",
+  "commitsmith.model": "meta-llama/llama-3.3-70b-instruct:free",
+  "commitsmith.temperature": 0.1,
+  "commitsmith.maxDiffChars": 12000,
+  "commitsmith.openRouterApiKey": ""
+}
